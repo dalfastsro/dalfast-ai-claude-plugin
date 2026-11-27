@@ -1,31 +1,40 @@
 # DALFAST AI for Claude
 
-**Business design, docs & brand.** Designs and documents for growing businesses, made from the chat. Built for companies, teams, shops, restaurants, schools, churches, agencies and professionals who want their whole business presence in one place.
+**Designs, videos and marketing for everyone.** Create professional designs and marketing content directly from Claude: tell DALFAST AI what you want to create, from a social post, flyer, poster or business card to a presentation, menu, invoice or ad. DALFAST AI finds a fitting template, adds your own words and creates it in your account, ready to open and finish.
+
+Built for creators, businesses, marketers, teams, professionals, entrepreneurs and anyone who wants to create great content faster.
 
 ## What it adds
 
 - **The DALFAST AI connector** (`https://dalfast.ai/connect/app`): find templates, make a design with your own words, list and open your designs, download them as PDF or PNG, and open them in DALFAST AI.
-- **The "Design with DALFAST" skill:** how Claude picks templates, writes short headlines and details, chooses the right size, and never invents prices, dates or contact details.
+- **Six skills** that show Claude how to do the common jobs well:
+  - **Design with DALFAST:** any design from a template, the right size, short headlines that work.
+  - **Flyer or poster:** events, sales, openings, launches and classes, with the details people need.
+  - **A week of posts:** a plan of 5 to 7 posts with captions, made as one matching set.
+  - **Brand kit:** colours, fonts and a tagline, with a matching business card, letterhead and intro post.
+  - **Video from a sentence:** a scene plan, script and cover, then the video is made in DALFAST AI.
+  - **Menu or price list:** every item and price exactly as you give them; long lists carry on to more pages.
 
-## Also in DALFAST AI (when you open your design there)
+Every skill uses only the facts you give: no made-up prices, dates, addresses, reviews or names.
 
-- **Design:** ready-made templates and builders for flyers, posters, brochures, menus, social posts, stories, covers, banners, cards, invitations, certificates, labels and business cards.
-- **Business documents:** proposals, contracts, invoices, business plans, reports, handbooks, policies, letterheads and CVs.
-- **Presentations:** decks from an outline, with a presenter view and live audience questions.
-- **Books and ebooks:** write, design and publish books, cookbooks, journals, planners, magazines and courses, with files ready for book stores.
-- **Websites:** one-page websites for your business, published in a few clicks.
-- **Your brand:** your logo, colours and fonts in one brand kit, used on everything you make.
-- **Marketing Studio:** adverts, social posts and campaigns for your products, in your brand.
-- **Video and sound:** a full video editor with tracks and subtitles, your own recordings, music and sound effects.
-- **Every size, print and share:** resize for every platform, print-ready PDFs, and posting to social media.
-- **Teams:** work together on the same account.
+## Also in DALFAST AI (when you open your creation there)
+
+- **Video editing:** a full editor with tracks, trimming and transitions, colour looks, subtitles, vertical videos for TikTok and Reels, long videos into Shorts, photo slideshows, and screen and camera recording.
+- **Images:** photo editing, filters and background removal.
+- **Sound:** your own voice recordings, music and sound effects, and volume and mixing for every clip.
+- **Quick designs:** social posts and stories, flyers, posters, menus, cards, invitations, thumbnails, web banners, business cards and presentations, from ready-made templates.
+- **Your brand:** your logo, colours and fonts in one place, on every design and video.
+- **Marketing Studio:** posts and adverts for your products, in your brand.
+- **Every size:** one design or video resized for every platform.
+- **Share:** download as PDF or PNG, print, or post to TikTok, YouTube, Instagram and more.
 
 ## Getting started
 
 1. Add the plugin, then connect your DALFAST AI account when Claude asks (free to start at https://dalfast.ai).
 2. Ask, for example:
-   - "Make a flyer for my bakery's grand opening on Saturday"
-   - "Make an invoice template for my cleaning business"
+   - "Make a grand opening flyer for my bakery"
+   - "Plan a week of Instagram posts for my new course"
+   - "Make a menu for my café: Espresso 2.20, Flat white 3.40, Almond croissant 3.20"
    - "Show my latest DALFAST designs and give me a PDF of the newest"
 
 ## Privacy and support
