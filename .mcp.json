@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dalfast-ai": {
+      "type": "http",
+      "url": "https://dalfast.ai/connect/app"
+    }
+  }
+}
