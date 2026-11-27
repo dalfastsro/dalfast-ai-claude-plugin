@@ -1,8 +1,8 @@
 {
     "name": "dalfast-ai",
     "displayName": "DALFAST AI",
-    "version": "1.0.1",
-    "description": "Business design, docs & brand: make flyers, posts, invoices and presentations from the chat with your own words, then finish them in DALFAST AI.",
+    "version": "1.0.2",
+    "description": "Designs, videos & marketing for everyone: make posts, flyers, menus, presentations, invoices, cards and ads from the chat with your own words, then finish them in DALFAST AI.",
     "author": {
         "name": "DALFAST, s.r.o.",
         "email": "support@dalfast.ai",
@@ -16,14 +16,18 @@
     "termsOfServiceUrl": "https://dalfast.ai/legal/terms",
     "license": "MIT",
     "keywords": [
-        "business",
         "design",
-        "documents",
-        "brand",
+        "video",
         "marketing",
-        "presentations",
+        "social media",
+        "flyer",
+        "menu",
+        "presentation",
+        "invoice",
+        "brand",
         "templates",
-        "small business",
+        "creators",
+        "business",
         "print"
     ]
 }
